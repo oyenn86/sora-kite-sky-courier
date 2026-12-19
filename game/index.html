@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sora Kite — Sky Courier</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720"></canvas>
+  <section id="menu" class="panel">
+    <p class="kicker">A tiny original flight game</p>
+    <h1>SORA KITE</h1>
+    <p class="sub">Sky Courier of the Lantern Coast</p>
+    <p class="brief">Thread the glowing courier rings over hills, river and harbour,
+    mind your fuel and airspeed, then bring the little kite-plane home to the
+    striped runway. Gentle hands land; greedy hands stall.</p>
+    <div id="missions"></div>
+    <button id="flyBtn">Take off</button>
+    <p class="keys">Mouse steers &middot; W/S throttle &middot; A/D bank &middot; arrows pitch &amp; roll<br>
+    F flaps &middot; G gear &middot; B brake &middot; C camera &middot; P pause &middot; R restart</p>
+  </section>
+  <section id="banner" class="hidden"></section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
